@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "roomType": "Deluxe Suite",
+    "capacity": 2,
+    "pricePerNight": 120,
+    "image": "https://via.placeholder.com/400x200.png?text=Deluxe+Suite"
+  },
+  {
+    "id": 2,
+    "roomType": "Family Room",
+    "capacity": 4,
+    "pricePerNight": 180,
+    "image": "https://via.placeholder.com/400x200.png?text=Family+Room"
+  },
+  {
+    "id": 3,
+    "roomType": "Single Room",
+    "capacity": 1,
+    "pricePerNight": 80,
+    "image": "https://via.placeholder.com/400x200.png?text=Single+Room"
+  }
+]
